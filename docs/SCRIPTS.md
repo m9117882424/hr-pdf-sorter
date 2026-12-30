@@ -4,9 +4,11 @@
 
 ## Краткая карта
 
+Первый запуск сортировщика показывает план. Проверьте назначение файлов на копии каталога. Флаг --move применяет перемещения.
+
 | Скрипт | Для чего нужен | Основной запуск |
 | --- | --- | --- |
-| `sort_payment_pdfs.py` | Раскладка PDF по папкам сотрудников по ФИО в имени файла. | `py sort_payment_pdfs.py --dir "папка" --move` |
+| `sort_payment_pdfs.py` | Раскладка PDF по папкам сотрудников по ФИО в имени файла. | `py sort_payment_pdfs.py --dir "папка"` |
 | `ru_decont.py` | Базовый движок сверки PDF-платёжек Ziraat с Excel. Поддерживает русские и турецкие формы. | `py ru_decont.py --excel "input.xlsx" --pdf-dir "pp_ru"` |
 | `ru_decont_fast.py` | Быстрый запускатель сверки: PDF обрабатываются параллельно, Excel заполняется последовательно. | `py ru_decont_fast.py --excel "input.xlsx" --pdf-dir "pp_ru" --workers 3` |
 | `compare_ru_decont.bat` | Windows-запуск ускоренного режима. | двойной клик по BAT |
