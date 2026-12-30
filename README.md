@@ -264,3 +264,5 @@ py ru_decont_fast.py --excel "input.xlsx" --pdf-dir "." --workers 3
 ```bat
 git status
 ```
+
+[Документация проекта · 10 разделов](docs/README.md)
