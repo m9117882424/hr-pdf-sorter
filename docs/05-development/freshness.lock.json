@@ -1,0 +1,28 @@
+{
+  "api": {
+    "files": {
+      "docs/03-api/README.md": "cfc8dbe48cca24b87b0326ba3a8d5be83381fb5d259ef798259918eee2f4fb51",
+      "docs/SCRIPTS.md": "b339ab4431526792187a7ddb07a7b5293cc59c5b2f7a4b54d7128fbb32f89a5e",
+      "ru_decont.py": "ec977acf4e7107580c8f3b0b102192b78ac20fe14d28dd866e3945c9557f6f4b",
+      "ru_decont_fast.py": "4537cb3bfd453d826b208f31b72e789d4cd6ef3b00cfd214625bb56a3883d840"
+    },
+    "reason": "Исходная сверка по ru_decont_fast.py. Для ускоренной сверки укажите `--excel` и при необходимости `--pdf-dir`. Параметр `--workers` по умолчанию равен 3."
+  },
+  "guides": {
+    "files": {
+      "docs/06-user-guides/README.md": "ea97cf25d4f801f9a36a3d44f4f425567798856dd3fdddffdb108fb2df1f0fe3",
+      "docs/SCRIPTS.md": "b339ab4431526792187a7ddb07a7b5293cc59c5b2f7a4b54d7128fbb32f89a5e",
+      "sort_payment_pdfs.py": "d424b5c536719608e4776996fcdf4cf9328abcf1164cfc8b954598fba3bb83b1"
+    },
+    "reason": "Исходная сверка по sort_payment_pdfs.py. Сначала выполните пробный просмотр с `--dir` на копии данных. Параметр `--move` включает перемещение файлов."
+  },
+  "ops": {
+    "files": {
+      "compare_ru_decont.bat": "77cc72d5d2e8da7d22ce7d66c9f04ffa1cd86f95f515f4761cf88669967d57ce",
+      "docs/04-operations/README.md": "86fcfac227fb49bead132e4d99aa0916bc49ead97e516c1288bb4894d61d0406",
+      "ru_decont.py": "ec977acf4e7107580c8f3b0b102192b78ac20fe14d28dd866e3945c9557f6f4b",
+      "ru_decont_fast.py": "4537cb3bfd453d826b208f31b72e789d4cd6ef3b00cfd214625bb56a3883d840"
+    },
+    "reason": "Исходная сверка по ru_decont_fast.py. Проверьте файл `RU_decont_unmatched_report.csv` рядом с книгой Excel. Разберите несопоставленные PDF вручную."
+  }
+}

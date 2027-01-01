@@ -7,3 +7,7 @@
 ## Проверить по исходникам
 
 - [ru_decont.py](../../ru_decont.py)
+
+<!-- tsm:facts:start -->
+Проверьте файл `RU_decont_unmatched_report.csv` рядом с книгой Excel. Разберите несопоставленные PDF вручную.
+<!-- tsm:facts:end -->
